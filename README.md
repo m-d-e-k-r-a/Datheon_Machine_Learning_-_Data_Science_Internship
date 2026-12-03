@@ -1,53 +1,173 @@
-# Task 4: NLP Sentiment Classification on Customer Reviews
+# Datheon Internship – Machine Learning Projects
 
-## Objective
-Build a Natural Language Processing (NLP) pipeline to classify customer reviews as positive or negative using TF-IDF and machine learning classifiers.
+## Overview
 
-## Dataset
-- **Source:** [Datheon Sentiment Reviews Dataset](https://www.datheon.in/datasets/sentiment_reviews.csv)
-- **Input:** Customer review text
-- **Target:** Sentiment (Positive / Negative)
-- **Problem Type:** Binary Text Classification
+This repository contains four machine learning projects completed as part of the Datheon Internship. The projects cover supervised learning, regression, customer churn prediction, and natural language processing (NLP).
 
-## Models
-- Multinomial Naive Bayes
+Each task focuses on data preprocessing, exploratory data analysis (EDA), model development, hyperparameter tuning, and performance evaluation using Python and Scikit-Learn.
+
+## Project Structure
+
+```text
+Datheon_Internship/
+│
+├── Task_1_Classification/
+│   ├── iris_classification.ipynb
+│   └── README.md
+│
+├── Task_2_Regression/
+│   ├── housing_regression.ipynb
+│   └── README.md
+│
+├── Task_3_Customer_Churn/
+│   ├── customer_churn.ipynb
+│   └── README.md
+│
+├── Task_4_NLP/
+│   ├── sentiment_analysis.ipynb
+│   └── README.md
+│
+└── README.md
+```
+
+## Tasks
+
+### Task 1: Multi-Class Benchmark Classification
+
+**Objective:** Build and evaluate supervised machine learning models for multi-class classification.
+
+**Dataset:** Iris Dataset  
+**Source:** [Seaborn Iris Dataset](https://raw.githubusercontent.com/mwaskom/seaborn-data/master/iris.csv)
+
+**Models:**
 - Logistic Regression
+- Decision Tree Classifier
 
-## Techniques
-- Text Cleaning and Preprocessing
-- HTML Tag and Punctuation Removal
-- Lowercasing and Tokenization
-- Stopword Removal
-- Lemmatization
-- TF-IDF Vectorization (`max_features=5000`)
-- Stratified Train-Test Split
-- Pipeline-based Model Training
-- Cross-Validation
+**Techniques:**
+- Exploratory Data Analysis (EDA)
+- Pairplots and correlation heatmaps
+- Train-test splitting
+- Feature scaling using StandardScaler
+- Pipeline-based preprocessing
+- Hyperparameter tuning using GridSearchCV
+- Decision boundary visualization
 
-## Evaluation Metrics
+**Evaluation Metrics:**
 - Accuracy
 - Precision
 - Recall
 - F1-score
-- ROC-AUC (when applicable)
+- Confusion Matrix
+- Classification Report
 
-## Visualizations
-- Sentiment Class Distribution
-- Confusion Matrices
-- Model Performance Comparison
-- ROC Curve
+### Task 2: California Housing Price Prediction
 
-## Additional Feature
-A `predict_sentiment()` helper function for testing custom review text.
+**Objective:** Develop regression models to predict median house values using housing-related features.
 
-## Deliverable
-`sentiment_analysis.ipynb`
+**Dataset:** California Housing Dataset
 
-## Tools & Libraries
+**Models:**
+- Linear Regression
+- Ridge Regression
+- Lasso Regression
+
+**Techniques:**
+- Exploratory Data Analysis
+- Missing value imputation
+- Feature engineering and interaction features
+- Categorical encoding and feature scaling
+- Correlation heatmap
+- Pipeline-based preprocessing
+- Hyperparameter tuning using GridSearchCV
+- Actual vs. predicted visualization
+- Residual analysis
+
+**Evaluation Metrics:**
+- Mean Absolute Error (MAE)
+- Root Mean Squared Error (RMSE)
+- R² Score
+
+### Task 3: Customer Churn Prediction
+
+**Objective:** Develop a classification model to predict whether a telecommunications customer is likely to leave the service.
+
+**Dataset:** IBM Telco Customer Churn Dataset
+
+**Models:**
+- Logistic Regression
+- Additional classification models as evaluated in the notebook
+
+**Techniques:**
+- Exploratory Data Analysis
+- Missing value handling and data type conversion
+- Categorical feature encoding
+- Feature scaling
+- Class distribution analysis
+- Pipeline-based preprocessing
+- Model training and evaluation
+- Hyperparameter tuning
+
+**Evaluation Metrics:**
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
+- Classification Report
+- ROC-AUC
+
+### Task 4: NLP Sentiment Classification on Customer Reviews
+
+**Objective:** Build a natural language processing pipeline to classify customer reviews based on their sentiment.
+
+**Dataset:** Customer Product Reviews Dataset
+
+**Techniques:**
+- Text preprocessing and cleaning
+- Lowercasing and tokenization
+- Stopword removal
+- Lemmatization
+- TF-IDF vectorization
+- Pipeline-based feature extraction and classification
+- Cross-validation
+- Hyperparameter tuning using GridSearchCV
+
+**Model:**
+- Multinomial Naive Bayes
+
+**Evaluation Metrics:**
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
+- Classification Report
+- Cross-validation performance
+
+## Technologies & Libraries
+
 - Python
+- Jupyter Notebook
 - NumPy
 - Pandas
 - Matplotlib
 - Seaborn
+- Scikit-Learn
 - NLTK
-- Scikit-learn
+
+## Key Learning Outcomes
+
+- Understanding supervised machine learning algorithms.
+- Performing exploratory data analysis and data visualization.
+- Handling missing values and preprocessing numerical and categorical data.
+- Applying feature engineering and feature scaling.
+- Building reusable machine learning pipelines.
+- Performing hyperparameter optimization with GridSearchCV.
+- Evaluating classification and regression models using appropriate metrics.
+- Applying NLP techniques for text preprocessing and sentiment classification.
+
+## Author
+GitHub: m-d-e-k-r-a
+**Mohammad Ekra**  
+CSE Undergraduate  
+Chittagong University of Engineering and Technology (CUET)
