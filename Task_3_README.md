@@ -1,18 +1,18 @@
-### Task 3: Predictive Customer Churn Classification
+# Task 3: Predictive Customer Churn Classification
 
-#### Objective
+## Objective
 Build machine learning models to predict customer churn using telecom subscription records and address class imbalance.
 
-#### Dataset
+## Dataset
 - **Source:** [IBM Telco Customer Churn Dataset](https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv)
 - **Target:** `Churn`
 - **Problem Type:** Binary Classification
 
-#### Models
+## Models
 - Random Forest Classifier
 - XGBoost Classifier
 
-#### Techniques
+## Techniques
 - Exploratory Data Analysis (EDA)
 - Data Cleaning and Type Conversion
 - Missing Value Imputation
@@ -23,23 +23,23 @@ Build machine learning models to predict customer churn using telecom subscripti
 - Stratified Cross-Validation
 - GridSearchCV Hyperparameter Tuning
 
-#### Evaluation Metrics
+## Evaluation Metrics
 - Accuracy
 - Precision
 - Recall
 - F1-score
 - ROC-AUC
 
-#### Visualizations
+## Visualizations
 - Churn Class Distribution
 - ROC-AUC Curves
 - Confusion Matrices
 - Top 10 Feature Importances
 
-#### Deliverable
+## Deliverable
 `customer_churn.ipynb`
 
-#### Tools & Libraries
+## Tools & Libraries
 - Python
 - NumPy
 - Pandas
